@@ -1,0 +1,2 @@
+古い方のSchoolアプリ
+新しい方はBottomNavigationアプリ
